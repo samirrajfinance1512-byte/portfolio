@@ -49,7 +49,9 @@ export default function Contact() {
 
           <div className="mt-8 flex flex-col items-center gap-1 font-mono text-sm text-text-tertiary">
   <p>{profile.email}</p>
-  <p>{profile.phone}</p>
+  <a href={`tel:${profile.phone}`} className="hover:text-text-primary transition-colors">
+    {profile.phone}
+  </a>
 </div>
         </Reveal>
       </div>

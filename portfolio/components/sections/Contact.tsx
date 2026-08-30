@@ -47,7 +47,10 @@ export default function Contact() {
             </a>
           </div>
 
-          <p className="mt-8 font-mono text-sm text-text-tertiary">{profile.email}</p>
+          <div className="mt-8 flex flex-col items-center gap-1 font-mono text-sm text-text-tertiary">
+  <p>{profile.email}</p>
+  <p>{profile.phone}</p>
+</div>
         </Reveal>
       </div>
     </section>
